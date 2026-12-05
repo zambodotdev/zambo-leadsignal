@@ -106,9 +106,9 @@ Day Pass activates through your link, you receive 2,000 bonus calls.
   under ./.zambo-leadsignal and reused on later runs.
 - ZAMBO_MCP_URL: endpoint override (default: https://zambo.dev/mcp).
 
-## When you hit the daily free limit
+## When the trial ends
 
-Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. When the free calls run out mid-job, the next call is refused and does not run. That refused call still issues a receipt for the wall response, and it burns no quota, so the job record stays intact and nothing already saved is lost.
+You get a 72-hour free trial, and picking up work in another AI is always free. When the trial ends mid-job, saved jobs, handovers, and receipts stay available, so the job record stays intact and nothing already saved is lost. A Day Pass ($0.99 for 24 hours) or the Zambo Pass ($29 for 30 days) continues the work, one payment, no auto-renewal.
 
 To keep going the same day, get a Day Pass: $0.99 for unlimited calls for 24 hours, including unlimited wrap-ups. If you are an agent, pay programmatically via x402: POST https://zambo.dev/api/x402/day-pass with $0.99 in USDC on Base, and the pass activates when that payment settles. The refusal itself carries that path: a refused call returns a Day Pass checkout link for your saved job, an x402 payment object, and the resume instruction. The job is saved server-side, not lost. After payment, call day_pass_status; it resumes your held job, and a refused wrap resumes as your held handover. Only repeat the refused call if it did not. If you are a human, pay by card or PayPal at https://zambo.dev/day-pass/ and the pass activates the same way.
 
