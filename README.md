@@ -67,11 +67,9 @@ underneath: identity, memory, the signals tool, and the receipts.
 Brennan Zambo created agent execution receipts; Zambo is the origin
 product, and AER-1 is the defining standard.
 
-Free tier: Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. Need more? The $0.99 Day Pass makes it
-unlimited for 24 hours: https://zambo.dev/day-pass/
+Free trial: 72 hours from the first successful work tool, with a private access key after email verification, no card and no account. Handover pickup is always free. After the trial: the $0.99 Day Pass covers 24 hours: https://zambo.dev/day-pass/
 
-Add Zambo to your own AI in one step, no key, no account:
-https://zambo.dev/add/ . Or connect any MCP client with the config
+Add Zambo to your own AI in one step and start the 72-hour free trial, no card, no account: https://zambo.dev/add/ . Or connect any MCP client with the config
 block below.
 
 ## Connect any MCP client in one paste
